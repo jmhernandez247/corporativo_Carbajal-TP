@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- 1. Configuración básica del documento y adaptación a pantallas móviles -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yehimi Pérez Carbajal | Abogada</title>
+  <!-- Carga la hoja de estilos principal -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-theme">
+  <!-- 2. Contenedor principal de la tarjeta digital -->
+  <main class="card" aria-label="Tarjeta de presentación digital">
+    <div class="card-inner">
+
+      <!-- 3. Emblema vectorial del despacho (SVG incrustado para máxima nitidez) -->
+      <div class="logo-wrapper" aria-hidden="true">
+        <svg class="firm-logo" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <!-- Rutas curvas superior e inferior para ubicar el texto circular -->
+            <path id="topArc" d="M 35,130 A 95,95 0 1,1 225,130" />
+            <path id="bottomArc" d="M 28,132 A 102,102 0 0,0 232,132" />
+          </defs>
+
+          <!-- Círculos exteriores e interiores que enmarcan el emblema -->
+          <circle cx="130" cy="130" r="118" fill="none" stroke="#c8ab6b" stroke-width="3.2" />
+          <circle cx="130" cy="130" r="80" fill="none" stroke="#c8ab6b" stroke-width="2.8" />
+
+          <!-- Texto curvo con el nombre del corporativo jurídico -->
+          <text fill="#c8ab6b" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" letter-spacing="1.4">
+            <textPath href="#topArc" startOffset="50%" text-anchor="middle">
+              CORPORATIVO JURÍDICO
+            </textPath>
+          </text>
+          <text fill="#c8ab6b" font-family="Arial, Helvetica, sans-serif" font-size="18.2" font-weight="700" letter-spacing="1">
+            <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">
+              CARBAJAL Y ASOCIADOS
+            </textPath>
+          </text>
+
+          <!-- Balanzas pequeñas laterales entre los textos curvos -->
+          <g stroke="#c8ab6b" stroke-width="1.3" fill="none">
+            <line x1="30" y1="121" x2="30" y2="137" />
+            <line x1="23" y1="124" x2="37" y2="124" />
+            <polygon points="23,124 20,131 26,131" fill="#6b1d24" />
+            <polygon points="37,124 34,131 40,131" fill="#6b1d24" />
+            <line x1="26" y1="137" x2="34" y2="137" />
+
+            <line x1="230" y1="121" x2="230" y2="137" />
+            <line x1="223" y1="124" x2="237" y2="124" />
+            <polygon points="223,124 220,131 226,131" fill="#6b1d24" />
+            <polygon points="237,124 234,131 240,131" fill="#6b1d24" />
+            <line x1="226" y1="137" x2="234" y2="137" />
+          </g>
+
+          <!-- Balanza central de la justicia -->
+          <g fill="#6b1d24" stroke="#c8ab6b" stroke-width="2" stroke-linejoin="round">
+            <!-- Base escalonada y columna central -->
+            <path d="M 102,184 L 158,184 L 154,177 L 143,177 L 135,169 L 135,103 L 125,103 L 125,169 L 117,177 L 106,177 Z" />
+            <!-- Remate superior -->
+            <circle cx="130" cy="87" r="4.5" />
+            <!-- Brazo horizontal curvo -->
+            <path d="M 85,100 Q 108,105 130,93 Q 152,105 175,100 L 175,105 Q 152,110 130,99 Q 108,110 85,105 Z" />
+            <!-- Platillo izquierdo -->
+            <path d="M 92,105 L 76,144 L 108,144 Z" fill="none" stroke="#c8ab6b" stroke-width="2.2" />
+            <path d="M 74,144 Q 92,155 110,144 Z" />
+            <!-- Platillo derecho -->
+            <path d="M 168,105 L 152,144 L 184,144 Z" fill="none" stroke="#c8ab6b" stroke-width="2.2" />
+            <path d="M 150,144 Q 168,155 186,144 Z" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- 4. Identidad principal: nombre en franja, cargo y materias de especialidad -->
+      <header class="card-header">
+        <div class="name-banner">
+          <h1 class="full-name">YEHIMI PÉREZ CARBAJAL</h1>
+        </div>
+        <p class="role">ABOGADA</p>
+        <!-- Descripción de áreas de especialidad jurídica debajo del cargo -->
+        <p class="specialty">Especialista en materia Civil, Familiar, Penal y Amparo</p>
+      </header>
+
+      <!-- 5. Rejilla de 2 columnas: WhatsApp y Facebook a la izquierda, Ubicación en mapa a la derecha -->
+      <section class="info-grid" aria-label="WhatsApp, Facebook y ubicación">
+        <!-- Columna izquierda: número único con redirección directa a WhatsApp y enlace de Facebook debajo -->
+        <div class="info-col">
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="gold-icon">
+              <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+            </svg>
+          </div>
+          <div class="phone-list">
+            <!-- Enlace wa.me con código de país 52 (México) + 7751971630 -->
+            <a
+              class="contact-link phone-link"
+              href="https://wa.me/527751971630"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Abrir chat de WhatsApp al 775 197 1630"
+            >
+              775 197 1630
+            </a>
+          </div>
+
+          <!-- Icono circular de Facebook debajo del teléfono -->
+          <div class="icon-box social-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="gold-icon">
+              <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V11H8v3h2v7h3v-7h2.2l.8-3H13V9.5c0-.28.22-.5.5-.5z"/>
+            </svg>
+          </div>
+          <!-- Enlace de Facebook con clases de estilo aplicadas -->
+          <a
+            class="contact-link social-link"
+            href="https://www.facebook.com/share/1Erck57fFi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Visitar página de Facebook de Carbajal Yehi"
+          >
+            Carbajal Yehi
+          </a>
+        </div>
+
+        <!-- Columna derecha: dirección física vinculada a Google Maps -->
+        <div class="info-col">
+          <div class="icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="gold-icon">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+            </svg>
+          </div>
+          <a
+            class="contact-link address-link"
+            id="address-text"
+            href="https://maps.app.goo.gl/EBHwad7GdC99futL7"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Abrir ubicación en Google Maps"
+          >
+            Tulancingo, Hidalgo.
+          </a>
+        </div>
+      </section>
+
+      <!-- 6. Sección inferior de correo electrónico con enlace mailto -->
+      <section class="email-section" aria-label="Correo electrónico">
+        <div class="icon-box email-icon-box" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="gold-icon outline-icon">
+            <rect x="3" y="5" width="18" height="14" rx="1.5" />
+            <polyline points="3,6 12,13 21,6" />
+          </svg>
+        </div>
+        <a
+          class="contact-link email-link"
+          href="mailto:licyehimipcarbajal@gmail.com"
+          title="Enviar un Correo a esta dirección de email"
+        >
+          licyehimipcarbajal@gmail.com
+        </a>
+      </section>
+
+      <!-- 7. Pie de tarjeta: botón controlado por script.js para copiar la dirección -->
+      <footer class="card-footer">
+        <button type="button" class="btn-copy" id="copy-address-btn">
+          Copiar datos.
+        </button>
+        <!-- Contenedor donde script.js muestra el mensaje de confirmación -->
+        <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- 8. Script interactivo cargado al final para asegurar que el DOM ya exista -->
+  <script src="script.js"></script>
+</body>
+</html>
